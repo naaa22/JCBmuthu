@@ -1,0 +1,27 @@
+{
+  "name": "jcb-rental-website",
+  "version": "1.0.0",
+  "description": "Lead-generation website for JCB & Heavy Machinery Rental Services",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "jcb",
+    "rental",
+    "heavy-machinery",
+    "earthmover",
+    "construction"
+  ],
+  "author": "JCBMUTHU",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "ejs": "^3.1.9",
+    "express": "^4.18.2",
+    "express-ejs-layouts": "^2.5.1",
+    "pg": "^8.11.3"
+  }
+}

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title><%= title %></title>
+    <meta name="description" content="<%= description %>">
+    <meta name="keywords" content="<%= keywords %>">
+    <meta name="author" content="<%= config.businessName %>">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph / Social Media -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="<%= title %>">
+    <meta property="og:description" content="<%= description %>">
+    <meta property="og:image" content="/images/og-image.jpg">
+    <meta property="og:url" content="<%= typeof canonical !== 'undefined' ? canonical : '' %>">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="<%= title %>">
+    <meta name="twitter:description" content="<%= description %>">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="<%= typeof canonical !== 'undefined' ? canonical : '' %>">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="/images/favicon.png">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'jcb-yellow': '#FFD100',
+                        'jcb-dark': '#1a1a2e',
+                        'jcb-gray': '#16213e',
+                        'jcb-accent': '#e94560'
+                    },
+                    fontFamily: {
+                        'heading': ['Outfit', 'sans-serif'],
+                        'body': ['Inter', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="/css/styles.css">
+    
+    <!-- Schema.org LocalBusiness Markup -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "<%= config.businessName %>",
+        "description": "<%= description %>",
+        "telephone": "<%= config.phoneNumber %>",
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "<%= config.cityName %>",
+            "addressCountry": "IN"
+        },
+        "priceRange": "$$",
+        "openingHours": "Mo-Su 00:00-24:00",
+        "serviceType": ["JCB Rental", "Excavator Rental", "Earthmoving Services"]
+    }
+    </script>
+</head>
+<body class="font-body bg-jcb-dark text-white">
+    
+    <%- include('../partials/header') %>
+    
+    <main>
+        <%- body %>
+    </main>
+    
+    <%- include('../partials/footer') %>
+    <%- include('../partials/whatsapp') %>
+    
+    <!-- Main JavaScript -->
+    <script src="/js/main.js"></script>
+</body>
+</html>

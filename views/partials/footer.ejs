@@ -1,0 +1,80 @@
+<!-- Footer -->
+<footer class="bg-jcb-gray border-t border-white/10">
+    <div class="container mx-auto px-4 py-12">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+
+            <!-- Brand -->
+            <div class="md:col-span-2">
+                <div class="flex items-center gap-3 mb-4">
+                    <div
+                        class="w-12 h-12 bg-gradient-to-br from-jcb-yellow to-yellow-500 rounded-xl flex items-center justify-center">
+                        <span class="text-2xl">🚜</span>
+                    </div>
+                    <div>
+                        <h3 class="font-heading font-bold text-xl text-white">
+                            <%= config.businessName %>
+                        </h3>
+                        <p class="text-sm text-gray-400">
+                            <%= config.cityName %>
+                        </p>
+                    </div>
+                </div>
+                <p class="text-gray-400 mb-4 max-w-md">
+                    Your trusted partner for JCB rental and earthmoving services. Professional operators,
+                    well-maintained machinery, and competitive rates.
+                </p>
+                <div class="flex gap-4">
+                    <a href="tel:<%= config.phoneNumber %>"
+                        class="w-10 h-10 bg-white/10 hover:bg-jcb-yellow hover:text-jcb-dark rounded-full flex items-center justify-center transition-all">
+                        📞
+                    </a>
+                    <a href="https://wa.me/<%= config.whatsappNumber %>" target="_blank"
+                        class="w-10 h-10 bg-white/10 hover:bg-green-500 rounded-full flex items-center justify-center transition-all">
+                        💬
+                    </a>
+                </div>
+            </div>
+
+            <!-- Quick Links -->
+            <div>
+                <h4 class="font-heading font-semibold text-white mb-4">Quick Links</h4>
+                <ul class="space-y-2">
+                    <li><a href="/" class="text-gray-400 hover:text-jcb-yellow transition-colors">Home</a></li>
+                    <li><a href="/services" class="text-gray-400 hover:text-jcb-yellow transition-colors">Our
+                            Services</a></li>
+                    <li><a href="#gallery" class="text-gray-400 hover:text-jcb-yellow transition-colors">Projects
+                            Gallery</a></li>
+                    <li><a href="#contact" class="text-gray-400 hover:text-jcb-yellow transition-colors">Contact Us</a>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Services -->
+            <div>
+                <h4 class="font-heading font-semibold text-white mb-4">Our Services</h4>
+                <ul class="space-y-2">
+                    <li><a href="/services/site-cleaning"
+                            class="text-gray-400 hover:text-jcb-yellow transition-colors">Site Cleaning</a></li>
+                    <li><a href="/services/foundation-digging"
+                            class="text-gray-400 hover:text-jcb-yellow transition-colors">Foundation Digging</a></li>
+                    <li><a href="/services/demolition"
+                            class="text-gray-400 hover:text-jcb-yellow transition-colors">Demolition</a></li>
+                    <li><a href="/services/trenching"
+                            class="text-gray-400 hover:text-jcb-yellow transition-colors">Trenching</a></li>
+                    <li><a href="/services/road-leveling"
+                            class="text-gray-400 hover:text-jcb-yellow transition-colors">Road Leveling</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="border-t border-white/10 mt-8 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+            <p class="text-gray-500 text-sm">
+                © <%= new Date().getFullYear() %>
+                    <%= config.businessName %>. All rights reserved.
+            </p>
+            <p class="text-gray-500 text-sm">
+                Serving <%= config.cityName %> & surrounding areas
+            </p>
+        </div>
+    </div>
+</footer>
